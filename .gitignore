@@ -4,11 +4,28 @@ build/
 # Tools directory (downloaded portable compilers and emulators)
 tools/
 
+# Compiled test & host binaries
+*.exe
+*.dll
+*.o
+*.obj
+*.iso
+*.img
+
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Local emulator state
+# Local emulator state & logs
 *.nvram
+*.log
 qemu.log
 serial.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
